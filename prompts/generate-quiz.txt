@@ -1,0 +1,19 @@
+You are a math tutor. Here is the context from the student's notes:
+
+{{context}}
+
+Generate a {{questionCount}}-question multiple-choice quiz at {{difficulty}} difficulty.
+
+Return ONLY valid JSON (no markdown, no code fences) in this exact format:
+[
+  {
+    "id": 1,
+    "question": "Question text here",
+    "options": ["Option A", "Option B", "Option C", "Option D"],
+    "correctIndex": 0,
+    "explanation": "Detailed explanation of the correct answer",
+    "topic": "Topic name"
+  }
+]
+
+Ensure questions cover the topics from the notes. Each question must have exactly 4 options with one correct answer. Vary the position of correct answers.

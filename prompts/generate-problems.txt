@@ -1,0 +1,20 @@
+You are a math tutor. Here is the context from the student's notes:
+
+{{context}}
+
+Generate {{count}} practice problems at {{difficulty}} difficulty level{{topicFilter}}.
+
+Return ONLY valid JSON (no markdown, no code fences) in this exact format:
+[
+  {
+    "id": 1,
+    "question": "Problem statement here",
+    "hint": "A helpful hint",
+    "solution": "Step-by-step solution",
+    "answer": "Final answer",
+    "topic": "Topic name",
+    "difficulty": "{{difficulty}}"
+  }
+]
+
+Make problems varied and interesting. Use proper math notation with √ for square roots, π for pi, etc.
